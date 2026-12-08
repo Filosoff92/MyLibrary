@@ -1,0 +1,25 @@
+
+<resources>
+
+    <style name="Theme.MyLibrary"
+        parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#263449</item>
+        <item name="colorSecondary">#607D8B</item>
+        <item name="android:statusBarColor">#263449</item>
+        <item name="android:navigationBarColor">#263449</item>
+    </style>
+
+    <style name="Theme.MyLibrary.Splash"
+        parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">
+            @color/splash_background
+        </item>
+        <item name="windowSplashScreenAnimatedIcon">
+            @drawable/ic_splash
+        </item>
+        <item name="postSplashScreenTheme">
+            @style/Theme.MyLibrary
+        </item>
+    </style>
+
+</resources>
