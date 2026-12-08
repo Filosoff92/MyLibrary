@@ -4,11 +4,11 @@
 
     <application
         android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:theme="@style/Theme.MyLibrary.Splash"
         android:label="Моя библиотека"
         android:supportsRtl="true">
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher_round"
 
         <activity
             android:name=".MainActivity"
